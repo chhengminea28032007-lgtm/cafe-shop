@@ -1,0 +1,32 @@
+.child{
+    background-color: yellow;
+    border: 2px black solid;
+}
+.parent{
+    
+    width: 900px;
+    display: grid;
+    gap: 5px;
+    grid-template-columns: 150px 1fr 150px;
+    grid-template-rows: 100px 300px 100px ;
+    grid-template-areas: 
+        "header header header"
+        "nav article ads"
+        "nav footer footer"
+    ;
+}
+.child1{
+    grid-area: header;
+}
+.child2{
+    grid-area: nav;
+}
+.child3{
+    grid-area: article;
+}
+.child4{
+    grid-area: ads;
+}
+.child5{
+    grid-area: footer;
+}
